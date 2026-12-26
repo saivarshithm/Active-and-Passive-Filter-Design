@@ -53,3 +53,7 @@ This project focuses on the design and implementation of **Active and Passive Fi
 
 ## 📩 Contact
 For any queries, feel free to reach out via **[saivarshith.mitukula@gmail.com]** or connect on **[[LinkedIn](https://www.linkedin.com/in/saivarshithmitukula/)]**.
+
+## Support
+
+<a href="https://www.buymeacoffee.com/saivarshithm"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&amp;emoji=&amp;slug=saivarshithm&amp;button_colour=5F7FFF&amp;font_colour=ffffff&amp;font_family=Cookie&amp;outline_colour=000000&amp;coffee_colour=FFDD00" alt="Buy saivarshithm a coffee" width="210"></a>
